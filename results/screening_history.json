@@ -1,30 +1,5 @@
 [
   {
-    "date": "2026-10-26",
-    "time": "14:34:41",
-    "total_analyzed": 172,
-    "top3": [
-      {
-        "stock_id": "6201",
-        "stock_name": "亞弘電",
-        "score": 58.7,
-        "grade": "B"
-      },
-      {
-        "stock_id": "6141",
-        "stock_name": "柏承",
-        "score": 57.6,
-        "grade": "C+"
-      },
-      {
-        "stock_id": "6924",
-        "stock_name": "榮惠-KY創",
-        "score": 56.2,
-        "grade": "C+"
-      }
-    ]
-  },
-  {
     "date": "2026-10-27",
     "time": "13:35:57",
     "total_analyzed": 173,
@@ -745,6 +720,31 @@
         "stock_id": "2412",
         "stock_name": "中華電",
         "score": 42.3,
+        "grade": "C"
+      }
+    ]
+  },
+  {
+    "date": "2026-11-30",
+    "time": "20:31:13",
+    "total_analyzed": 173,
+    "top3": [
+      {
+        "stock_id": "6614",
+        "stock_name": "資拓宏宇",
+        "score": 65.3,
+        "grade": "B"
+      },
+      {
+        "stock_id": "2412",
+        "stock_name": "中華電",
+        "score": 47.2,
+        "grade": "C"
+      },
+      {
+        "stock_id": "2379",
+        "stock_name": "瑞昱",
+        "score": 47.2,
         "grade": "C"
       }
     ]
