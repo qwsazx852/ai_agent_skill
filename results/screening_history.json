@@ -1,30 +1,5 @@
 [
   {
-    "date": "2026-10-27",
-    "time": "18:11:55",
-    "total_analyzed": 172,
-    "top3": [
-      {
-        "stock_id": "6456",
-        "stock_name": "GIS-KY",
-        "score": 60.3,
-        "grade": "B"
-      },
-      {
-        "stock_id": "6464",
-        "stock_name": "台數科",
-        "score": 58.4,
-        "grade": "B"
-      },
-      {
-        "stock_id": "6415",
-        "stock_name": "矽力*-KY",
-        "score": 52.3,
-        "grade": "C+"
-      }
-    ]
-  },
-  {
     "date": "2026-10-28",
     "time": "14:31:19",
     "total_analyzed": 173,
@@ -740,6 +715,31 @@
         "stock_name": "聯發科",
         "score": 47.2,
         "grade": "C"
+      },
+      {
+        "stock_id": "3661",
+        "stock_name": "世芯-KY",
+        "score": 47.2,
+        "grade": "C"
+      }
+    ]
+  },
+  {
+    "date": "2026-12-02",
+    "time": "11:11:42",
+    "total_analyzed": 173,
+    "top3": [
+      {
+        "stock_id": "5388",
+        "stock_name": "中磊",
+        "score": 58.4,
+        "grade": "B"
+      },
+      {
+        "stock_id": "2610",
+        "stock_name": "華航",
+        "score": 50.3,
+        "grade": "C+"
       },
       {
         "stock_id": "3661",
