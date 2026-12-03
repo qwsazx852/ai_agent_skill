@@ -1,30 +1,5 @@
 [
   {
-    "date": "2026-10-28",
-    "time": "14:31:19",
-    "total_analyzed": 173,
-    "top3": [
-      {
-        "stock_id": "6456",
-        "stock_name": "GIS-KY",
-        "score": 70.3,
-        "grade": "B+"
-      },
-      {
-        "stock_id": "6415",
-        "stock_name": "矽力*-KY",
-        "score": 62.7,
-        "grade": "B"
-      },
-      {
-        "stock_id": "6582",
-        "stock_name": "申豐",
-        "score": 57.1,
-        "grade": "C+"
-      }
-    ]
-  },
-  {
     "date": "2026-10-29",
     "time": "14:39:35",
     "total_analyzed": 173,
@@ -746,6 +721,31 @@
         "stock_name": "世芯-KY",
         "score": 47.2,
         "grade": "C"
+      }
+    ]
+  },
+  {
+    "date": "2026-12-03",
+    "time": "09:26:42",
+    "total_analyzed": 173,
+    "top3": [
+      {
+        "stock_id": "3054",
+        "stock_name": "立萬利",
+        "score": 73.4,
+        "grade": "B+"
+      },
+      {
+        "stock_id": "6794",
+        "stock_name": "向榮生技-創",
+        "score": 72.0,
+        "grade": "B+"
+      },
+      {
+        "stock_id": "6641",
+        "stock_name": "基士德-KY",
+        "score": 66.7,
+        "grade": "B"
       }
     ]
   }
