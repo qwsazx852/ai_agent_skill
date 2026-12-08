@@ -1,30 +1,5 @@
 [
   {
-    "date": "2026-11-02",
-    "time": "17:26:50",
-    "total_analyzed": 172,
-    "top3": [
-      {
-        "stock_id": "6491",
-        "stock_name": "晶碩",
-        "score": 62.0,
-        "grade": "B"
-      },
-      {
-        "stock_id": "6582",
-        "stock_name": "申豐",
-        "score": 54.7,
-        "grade": "C+"
-      },
-      {
-        "stock_id": "6614",
-        "stock_name": "資拓宏宇",
-        "score": 46.1,
-        "grade": "C"
-      }
-    ]
-  },
-  {
     "date": "2026-11-03",
     "time": "15:28:48",
     "total_analyzed": 173,
@@ -746,6 +721,31 @@
         "stock_name": "統新",
         "score": 51.0,
         "grade": "C+"
+      }
+    ]
+  },
+  {
+    "date": "2026-12-08",
+    "time": "19:47:30",
+    "total_analyzed": 172,
+    "top3": [
+      {
+        "stock_id": "6213",
+        "stock_name": "聯茂",
+        "score": 54.1,
+        "grade": "C+"
+      },
+      {
+        "stock_id": "8466",
+        "stock_name": "美吉吉-KY",
+        "score": 46.4,
+        "grade": "C"
+      },
+      {
+        "stock_id": "6214",
+        "stock_name": "精誠",
+        "score": 45.0,
+        "grade": "C"
       }
     ]
   }
