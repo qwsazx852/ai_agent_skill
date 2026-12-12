@@ -1,30 +1,5 @@
 [
   {
-    "date": "2026-11-05",
-    "time": "15:49:06",
-    "total_analyzed": 173,
-    "top3": [
-      {
-        "stock_id": "6467",
-        "stock_name": "泰合",
-        "score": 55.4,
-        "grade": "C+"
-      },
-      {
-        "stock_id": "5007",
-        "stock_name": "三星",
-        "score": 54.1,
-        "grade": "C+"
-      },
-      {
-        "stock_id": "6491",
-        "stock_name": "晶碩",
-        "score": 48.9,
-        "grade": "C+"
-      }
-    ]
-  },
-  {
     "date": "2026-11-06",
     "time": "15:23:58",
     "total_analyzed": 172,
@@ -746,6 +721,31 @@
         "stock_name": "億豐",
         "score": 58.9,
         "grade": "B"
+      }
+    ]
+  },
+  {
+    "date": "2026-12-12",
+    "time": "00:49:51",
+    "total_analyzed": 172,
+    "top3": [
+      {
+        "stock_id": "6614",
+        "stock_name": "資拓宏宇",
+        "score": 55.0,
+        "grade": "C+"
+      },
+      {
+        "stock_id": "2006",
+        "stock_name": "東和鋼鐵",
+        "score": 42.3,
+        "grade": "C"
+      },
+      {
+        "stock_id": "2412",
+        "stock_name": "中華電",
+        "score": 42.3,
+        "grade": "C"
       }
     ]
   }
