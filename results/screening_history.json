@@ -1,30 +1,5 @@
 [
   {
-    "date": "2026-11-10",
-    "time": "19:56:49",
-    "total_analyzed": 173,
-    "top3": [
-      {
-        "stock_id": "6582",
-        "stock_name": "申豐",
-        "score": 54.2,
-        "grade": "C+"
-      },
-      {
-        "stock_id": "6467",
-        "stock_name": "泰合",
-        "score": 54.1,
-        "grade": "C+"
-      },
-      {
-        "stock_id": "4977",
-        "stock_name": "眾達-KY",
-        "score": 42.3,
-        "grade": "C"
-      }
-    ]
-  },
-  {
     "date": "2026-11-11",
     "time": "15:37:56",
     "total_analyzed": 172,
@@ -744,6 +719,31 @@
       {
         "stock_id": "2006",
         "stock_name": "東和鋼鐵",
+        "score": 42.3,
+        "grade": "C"
+      }
+    ]
+  },
+  {
+    "date": "2026-12-16",
+    "time": "18:23:52",
+    "total_analyzed": 172,
+    "top3": [
+      {
+        "stock_id": "6550",
+        "stock_name": "北極星藥業-KY",
+        "score": 59.6,
+        "grade": "B"
+      },
+      {
+        "stock_id": "2006",
+        "stock_name": "東和鋼鐵",
+        "score": 42.3,
+        "grade": "C"
+      },
+      {
+        "stock_id": "2395",
+        "stock_name": "研華",
         "score": 42.3,
         "grade": "C"
       }
