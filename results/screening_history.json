@@ -1,30 +1,5 @@
 [
   {
-    "date": "2026-11-12",
-    "time": "16:17:35",
-    "total_analyzed": 173,
-    "top3": [
-      {
-        "stock_id": "6924",
-        "stock_name": "榮惠-KY創",
-        "score": 59.0,
-        "grade": "B"
-      },
-      {
-        "stock_id": "6582",
-        "stock_name": "申豐",
-        "score": 53.7,
-        "grade": "C+"
-      },
-      {
-        "stock_id": "6467",
-        "stock_name": "泰合",
-        "score": 53.3,
-        "grade": "C+"
-      }
-    ]
-  },
-  {
     "date": "2026-11-13",
     "time": "15:41:39",
     "total_analyzed": 173,
@@ -745,6 +720,31 @@
         "stock_id": "6213",
         "stock_name": "聯茂",
         "score": 49.0,
+        "grade": "C+"
+      }
+    ]
+  },
+  {
+    "date": "2026-12-18",
+    "time": "14:26:08",
+    "total_analyzed": 172,
+    "top3": [
+      {
+        "stock_id": "5388",
+        "stock_name": "中磊",
+        "score": 67.9,
+        "grade": "B"
+      },
+      {
+        "stock_id": "6533",
+        "stock_name": "晶心科",
+        "score": 56.5,
+        "grade": "C+"
+      },
+      {
+        "stock_id": "5203",
+        "stock_name": "訊連",
+        "score": 56.5,
         "grade": "C+"
       }
     ]
