@@ -1,30 +1,5 @@
 [
   {
-    "date": "2026-11-13",
-    "time": "15:41:39",
-    "total_analyzed": 173,
-    "top3": [
-      {
-        "stock_id": "6924",
-        "stock_name": "榮惠-KY創",
-        "score": 62.8,
-        "grade": "B"
-      },
-      {
-        "stock_id": "5469",
-        "stock_name": "瀚宇博",
-        "score": 59.6,
-        "grade": "B"
-      },
-      {
-        "stock_id": "6467",
-        "stock_name": "泰合",
-        "score": 52.5,
-        "grade": "C+"
-      }
-    ]
-  },
-  {
     "date": "2026-11-16",
     "time": "17:28:30",
     "total_analyzed": 173,
@@ -745,6 +720,31 @@
         "stock_id": "5203",
         "stock_name": "訊連",
         "score": 56.5,
+        "grade": "C+"
+      }
+    ]
+  },
+  {
+    "date": "2026-12-21",
+    "time": "17:14:31",
+    "total_analyzed": 172,
+    "top3": [
+      {
+        "stock_id": "5292",
+        "stock_name": "華懋",
+        "score": 61.5,
+        "grade": "B"
+      },
+      {
+        "stock_id": "5522",
+        "stock_name": "遠雄",
+        "score": 58.9,
+        "grade": "B"
+      },
+      {
+        "stock_id": "5521",
+        "stock_name": "工信",
+        "score": 56.9,
         "grade": "C+"
       }
     ]
