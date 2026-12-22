@@ -1,31 +1,6 @@
 [
   {
     "date": "2026-11-17",
-    "time": "17:05:18",
-    "total_analyzed": 173,
-    "top3": [
-      {
-        "stock_id": "6614",
-        "stock_name": "資拓宏宇",
-        "score": 60.9,
-        "grade": "B"
-      },
-      {
-        "stock_id": "6924",
-        "stock_name": "榮惠-KY創",
-        "score": 59.2,
-        "grade": "B"
-      },
-      {
-        "stock_id": "6446",
-        "stock_name": "藥華藥",
-        "score": 58.4,
-        "grade": "B"
-      }
-    ]
-  },
-  {
-    "date": "2026-11-17",
     "time": "21:15:31",
     "total_analyzed": 173,
     "top3": [
@@ -746,6 +721,31 @@
         "stock_name": "泰福-KY",
         "score": 61.2,
         "grade": "B"
+      }
+    ]
+  },
+  {
+    "date": "2026-12-22",
+    "time": "19:34:14",
+    "total_analyzed": 171,
+    "top3": [
+      {
+        "stock_id": "6541",
+        "stock_name": "泰福-KY",
+        "score": 59.8,
+        "grade": "B"
+      },
+      {
+        "stock_id": "5522",
+        "stock_name": "遠雄",
+        "score": 57.5,
+        "grade": "C+"
+      },
+      {
+        "stock_id": "5515",
+        "stock_name": "建國",
+        "score": 56.8,
+        "grade": "C+"
       }
     ]
   }
