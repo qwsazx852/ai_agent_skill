@@ -1,30 +1,5 @@
 [
   {
-    "date": "2026-11-20",
-    "time": "16:22:51",
-    "total_analyzed": 173,
-    "top3": [
-      {
-        "stock_id": "6614",
-        "stock_name": "資拓宏宇",
-        "score": 58.2,
-        "grade": "B"
-      },
-      {
-        "stock_id": "5007",
-        "stock_name": "三星",
-        "score": 46.4,
-        "grade": "C"
-      },
-      {
-        "stock_id": "2412",
-        "stock_name": "中華電",
-        "score": 42.3,
-        "grade": "C"
-      }
-    ]
-  },
-  {
     "date": "2026-11-23",
     "time": "19:29:56",
     "total_analyzed": 172,
@@ -745,6 +720,31 @@
         "stock_id": "6467",
         "stock_name": "泰合",
         "score": 53.6,
+        "grade": "C+"
+      }
+    ]
+  },
+  {
+    "date": "2026-12-28",
+    "time": "18:12:20",
+    "total_analyzed": 172,
+    "top3": [
+      {
+        "stock_id": "6863",
+        "stock_name": "永道-KY",
+        "score": 59.4,
+        "grade": "B"
+      },
+      {
+        "stock_id": "6776",
+        "stock_name": "展碁國際",
+        "score": 49.0,
+        "grade": "C+"
+      },
+      {
+        "stock_id": "6243",
+        "stock_name": "迅杰",
+        "score": 48.9,
         "grade": "C+"
       }
     ]
