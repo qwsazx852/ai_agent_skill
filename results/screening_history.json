@@ -1,30 +1,5 @@
 [
   {
-    "date": "2026-11-23",
-    "time": "19:29:56",
-    "total_analyzed": 172,
-    "top3": [
-      {
-        "stock_id": "2412",
-        "stock_name": "中華電",
-        "score": 42.3,
-        "grade": "C"
-      },
-      {
-        "stock_id": "1472",
-        "stock_name": "三洋實業",
-        "score": 42.3,
-        "grade": "C"
-      },
-      {
-        "stock_id": "3054",
-        "stock_name": "立萬利",
-        "score": 42.3,
-        "grade": "C"
-      }
-    ]
-  },
-  {
     "date": "2026-11-24",
     "time": "19:06:09",
     "total_analyzed": 172,
@@ -746,6 +721,31 @@
         "stock_name": "迅杰",
         "score": 48.9,
         "grade": "C+"
+      }
+    ]
+  },
+  {
+    "date": "2026-12-29",
+    "time": "15:58:03",
+    "total_analyzed": 172,
+    "top3": [
+      {
+        "stock_id": "6625",
+        "stock_name": "必應",
+        "score": 65.5,
+        "grade": "B"
+      },
+      {
+        "stock_id": "6446",
+        "stock_name": "藥華藥",
+        "score": 58.9,
+        "grade": "B"
+      },
+      {
+        "stock_id": "6541",
+        "stock_name": "泰福-KY",
+        "score": 58.1,
+        "grade": "B"
       }
     ]
   }
