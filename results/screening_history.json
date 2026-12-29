@@ -1,31 +1,6 @@
 [
   {
     "date": "2026-11-24",
-    "time": "19:06:09",
-    "total_analyzed": 172,
-    "top3": [
-      {
-        "stock_id": "5007",
-        "stock_name": "三星",
-        "score": 53.3,
-        "grade": "C+"
-      },
-      {
-        "stock_id": "2412",
-        "stock_name": "中華電",
-        "score": 42.3,
-        "grade": "C"
-      },
-      {
-        "stock_id": "3054",
-        "stock_name": "立萬利",
-        "score": 42.3,
-        "grade": "C"
-      }
-    ]
-  },
-  {
-    "date": "2026-11-24",
     "time": "22:42:12",
     "total_analyzed": 173,
     "top3": [
@@ -746,6 +721,31 @@
         "stock_name": "泰福-KY",
         "score": 58.1,
         "grade": "B"
+      }
+    ]
+  },
+  {
+    "date": "2026-12-29",
+    "time": "20:21:10",
+    "total_analyzed": 172,
+    "top3": [
+      {
+        "stock_id": "5388",
+        "stock_name": "中磊",
+        "score": 60.9,
+        "grade": "B"
+      },
+      {
+        "stock_id": "6533",
+        "stock_name": "晶心科",
+        "score": 51.3,
+        "grade": "C+"
+      },
+      {
+        "stock_id": "6605",
+        "stock_name": "帝寶",
+        "score": 48.5,
+        "grade": "C+"
       }
     ]
   }
