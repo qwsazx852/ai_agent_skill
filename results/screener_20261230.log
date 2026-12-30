@@ -1,0 +1,159 @@
+2026-12-30 15:34:46 [INFO] ============================================================
+2026-12-30 15:34:46 [INFO] 🇹🇼 台灣股市每日篩選系統
+2026-12-30 15:34:46 [INFO] 執行時間: 2026-12-30 15:34:46
+2026-12-30 15:34:46 [INFO] 模式: 真實資料
+2026-12-30 15:34:46 [INFO] ============================================================
+2026-12-30 15:34:47 [INFO] 🚀 開始每日股票篩選 - 2026-12-30
+2026-12-30 15:34:47 [INFO] 📋 Step 1: 取得股票清單...
+2026-12-30 15:34:48 [INFO] FinMind 過濾後有效股票: 1948 檔
+2026-12-30 15:34:48 [INFO] FinMind 取得台股清單: 1948 檔
+2026-12-30 15:34:48 [INFO] 最終股票池 (FinMind): 300 檔
+2026-12-30 15:34:48 [INFO] 股票池: 300 檔
+2026-12-30 15:34:48 [INFO] 📥 Step 2: 下載股票價格資料...
+2026-12-30 15:34:48 [INFO] 下載批次 1: ['2475.TW', '2888.TW', '5534.TW']...
+2026-12-30 15:34:50 [INFO] 下載批次 2: ['2454.TW', '2449.TW', '2301.TW']...
+2026-12-30 15:34:52 [INFO] 下載批次 3: ['1303.TW', '3706.TW', '3711.TW']...
+2026-12-30 15:34:54 [INFO] 下載批次 4: ['2609.TW', '2610.TW', '2615.TW']...
+2026-12-30 15:34:56 [INFO] 下載批次 5: ['2495.TW', '6869.TW', '6873.TW']...
+2026-12-30 15:34:57 [INFO] 下載批次 6: ['2739.TW', '8467.TW', '4536.TW']...
+2026-12-30 15:34:59 [INFO] 下載批次 7: ['8454.TW', '8422.TW', '6670.TW']...
+2026-12-30 15:35:01 [INFO] 下載批次 8: ['1311.TW', '2384.TW', '6949.TW']...
+2026-12-30 15:35:03 [INFO] 下載批次 9: ['6702.TW', '2254.TW', '2258.TW']...
+2026-12-30 15:35:05 [INFO] 下載批次 10: ['2361.TW', '2341.TW', '1107.TW']...
+2026-12-30 15:35:07 [INFO] 下載批次 11: ['8199.TW', '3150.TW', '6534.TW']...
+2026-12-30 15:35:09 [INFO] 下載批次 12: ['2437.TW', '8497.TW', '6288.TW']...
+2026-12-30 15:35:11 [INFO] 下載批次 13: ['3383.TW', '2448.TW', '1592.TW']...
+2026-12-30 15:35:13 [INFO] 下載批次 14: ['1589.TW', '1507.TW', '1701.TW']...
+2026-12-30 15:35:15 [INFO] 下載批次 15: ['6541.TW', '6550.TW', '6477.TW']...
+2026-12-30 15:35:17 [INFO] 成功下載 172/300 檔股票資料
+2026-12-30 15:35:17 [INFO] 成功下載 172/300 檔價格資料
+2026-12-30 15:35:17 [INFO] ✅ 資料新鮮度: 今日盤後資料（2026-12-30）
+2026-12-30 15:35:17 [INFO] 🌐 Step 2.5: 評估大盤市場環境...
+2026-12-30 15:35:17 [INFO] 大盤狀態: 🔄 大盤震盪，個股分化 (評分乘數: 0.92)
+2026-12-30 15:35:17 [INFO] 市場信號: ⚠️ 大盤均線走平，宜精選個股
+2026-12-30 15:35:17 [INFO] 🏭 Step 3: 分析產業趨勢...
+2026-12-30 15:35:17 [INFO] 分析了 33 個產業
+2026-12-30 15:35:17 [INFO] 分析 33 個產業
+2026-12-30 15:35:17 [INFO] 最強產業: 生技醫療業 (+46.0%)
+2026-12-30 15:35:17 [INFO] 🔍 Step 4: 逐檔個股分析...
+2026-12-30 15:35:29 [WARNING] FinMind 法人資料擷取失敗 5534: HTTPSConnectionPool(host='api.finmindtrade.com', port=443): Read timed out. (read timeout=10)
+2026-12-30 15:35:40 [WARNING] FinMind 月營收擷取失敗 5880: HTTPSConnectionPool(host='api.finmindtrade.com', port=443): Read timed out. (read timeout=10)
+2026-12-30 15:35:53 [WARNING] FinMind 月營收擷取失敗 6669: HTTPSConnectionPool(host='api.finmindtrade.com', port=443): Read timed out. (read timeout=10)
+2026-12-30 15:36:12 [WARNING] FinMind 大戶持股資料擷取失敗 6770: HTTPSConnectionPool(host='api.finmindtrade.com', port=443): Read timed out. (read timeout=15)
+2026-12-30 15:36:28 [WARNING] FinMind 融資融券擷取失敗 2002: HTTPSConnectionPool(host='api.finmindtrade.com', port=443): Read timed out. (read timeout=10)
+2026-12-30 15:36:50 [WARNING] FinMind 融資融券擷取失敗 2395: HTTPSConnectionPool(host='api.finmindtrade.com', port=443): Read timed out. (read timeout=10)
+2026-12-30 15:37:00 [WARNING] FinMind 財報資料擷取失敗 2404: HTTPSConnectionPool(host='api.finmindtrade.com', port=443): Read timed out. (read timeout=10)
+2026-12-30 15:37:13 [WARNING] FinMind 財報資料擷取失敗 2408: HTTPSConnectionPool(host='api.finmindtrade.com', port=443): Read timed out. (read timeout=10)
+2026-12-30 15:37:26 [WARNING] FinMind 財報資料擷取失敗 2409: HTTPSConnectionPool(host='api.finmindtrade.com', port=443): Read timed out. (read timeout=10)
+2026-12-30 15:37:41 [WARNING] FinMind 融資融券擷取失敗 2412: HTTPSConnectionPool(host='api.finmindtrade.com', port=443): Read timed out. (read timeout=10)
+2026-12-30 15:37:56 [WARNING] FinMind 融資融券擷取失敗 2379: HTTPSConnectionPool(host='api.finmindtrade.com', port=443): Read timed out. (read timeout=10)
+2026-12-30 15:38:19 [WARNING] FinMind 大戶持股資料擷取失敗 2454: HTTPSConnectionPool(host='api.finmindtrade.com', port=443): Read timed out. (read timeout=15)
+2026-12-30 15:38:23 [INFO]   已分析 20/300 檔...
+2026-12-30 15:38:41 [WARNING] FinMind 法人資料擷取失敗 2308: HTTPSConnectionPool(host='api.finmindtrade.com', port=443): Read timed out. (read timeout=10)
+2026-12-30 15:38:58 [WARNING] FinMind 月營收擷取失敗 2227: HTTPSConnectionPool(host='api.finmindtrade.com', port=443): Read timed out. (read timeout=10)
+2026-12-30 15:39:14 [WARNING] FinMind 大戶持股資料擷取失敗 2227: HTTPSConnectionPool(host='api.finmindtrade.com', port=443): Read timed out. (read timeout=15)
+2026-12-30 15:39:36 [WARNING] FinMind 月營收擷取失敗 2357: HTTPSConnectionPool(host='api.finmindtrade.com', port=443): Read timed out. (read timeout=10)
+2026-12-30 15:39:47 [WARNING] FinMind 法人資料擷取失敗 2357: HTTPSConnectionPool(host='api.finmindtrade.com', port=443): Read timed out. (read timeout=10)
+2026-12-30 15:40:10 [WARNING] FinMind 大戶持股資料擷取失敗 2338: HTTPSConnectionPool(host='api.finmindtrade.com', port=443): Read timed out. (read timeout=15)
+2026-12-30 15:40:22 [WARNING] FinMind 財報資料擷取失敗 2344: HTTPSConnectionPool(host='api.finmindtrade.com', port=443): Read timed out. (read timeout=10)
+2026-12-30 15:40:35 [WARNING] FinMind 月營收擷取失敗 2348: HTTPSConnectionPool(host='api.finmindtrade.com', port=443): Read timed out. (read timeout=10)
+2026-12-30 15:40:49 [WARNING] FinMind 融資融券擷取失敗 1216: HTTPSConnectionPool(host='api.finmindtrade.com', port=443): Read timed out. (read timeout=10)
+2026-12-30 15:41:01 [WARNING] FinMind 法人資料擷取失敗 1326: HTTPSConnectionPool(host='api.finmindtrade.com', port=443): Read timed out. (read timeout=10)
+2026-12-30 15:41:12 [WARNING] FinMind 財報資料擷取失敗 1301: HTTPSConnectionPool(host='api.finmindtrade.com', port=443): Read timed out. (read timeout=10)
+2026-12-30 15:41:25 [WARNING] FinMind 財報資料擷取失敗 1303: HTTPSConnectionPool(host='api.finmindtrade.com', port=443): Read timed out. (read timeout=10)
+2026-12-30 15:41:38 [WARNING] FinMind 月營收擷取失敗 3706: HTTPSConnectionPool(host='api.finmindtrade.com', port=443): Read timed out. (read timeout=10)
+2026-12-30 15:41:50 [WARNING] FinMind 融資融券擷取失敗 3706: HTTPSConnectionPool(host='api.finmindtrade.com', port=443): Read timed out. (read timeout=10)
+2026-12-30 15:41:50 [INFO]   已分析 40/300 檔...
+2026-12-30 15:42:17 [WARNING] FinMind 財報資料擷取失敗 4977: HTTPSConnectionPool(host='api.finmindtrade.com', port=443): Read timed out. (read timeout=10)
+2026-12-30 15:42:29 [WARNING] FinMind 法人資料擷取失敗 4977: HTTPSConnectionPool(host='api.finmindtrade.com', port=443): Read timed out. (read timeout=10)
+2026-12-30 15:42:40 [WARNING] FinMind 財報資料擷取失敗 4938: HTTPSConnectionPool(host='api.finmindtrade.com', port=443): Read timed out. (read timeout=10)
+2026-12-30 15:43:01 [WARNING] FinMind 法人資料擷取失敗 2884: HTTPSConnectionPool(host='api.finmindtrade.com', port=443): Read timed out. (read timeout=10)
+2026-12-30 15:43:11 [WARNING] FinMind 融資融券擷取失敗 2884: HTTPSConnectionPool(host='api.finmindtrade.com', port=443): Read timed out. (read timeout=10)
+2026-12-30 15:43:39 [WARNING] FinMind 月營收擷取失敗 2498: HTTPSConnectionPool(host='api.finmindtrade.com', port=443): Read timed out. (read timeout=10)
+2026-12-30 15:43:56 [WARNING] FinMind 融資融券擷取失敗 2610: HTTPSConnectionPool(host='api.finmindtrade.com', port=443): Read timed out. (read timeout=10)
+2026-12-30 15:43:56 [INFO]   已分析 60/300 檔...
+2026-12-30 15:44:26 [WARNING] FinMind 融資融券擷取失敗 3669: HTTPSConnectionPool(host='api.finmindtrade.com', port=443): Read timed out. (read timeout=10)
+2026-12-30 15:44:39 [WARNING] FinMind 法人資料擷取失敗 2241: HTTPSConnectionPool(host='api.finmindtrade.com', port=443): Read timed out. (read timeout=10)
+2026-12-30 15:44:50 [WARNING] FinMind 月營收擷取失敗 1453: HTTPSConnectionPool(host='api.finmindtrade.com', port=443): Read timed out. (read timeout=10)
+2026-12-30 15:45:01 [WARNING] FinMind 法人資料擷取失敗 1453: HTTPSConnectionPool(host='api.finmindtrade.com', port=443): Read timed out. (read timeout=10)
+2026-12-30 15:45:36 [WARNING] FinMind 月營收擷取失敗 6431: HTTPSConnectionPool(host='api.finmindtrade.com', port=443): Read timed out. (read timeout=10)
+2026-12-30 15:45:52 [WARNING] FinMind 財報資料擷取失敗 6869: HTTPSConnectionPool(host='api.finmindtrade.com', port=443): Read timed out. (read timeout=10)
+2026-12-30 15:45:54 [INFO]   已分析 80/300 檔...
+2026-12-30 15:46:10 [WARNING] FinMind 財報資料擷取失敗 2731: HTTPSConnectionPool(host='api.finmindtrade.com', port=443): Read timed out. (read timeout=10)
+2026-12-30 15:46:42 [WARNING] FinMind 法人資料擷取失敗 8462: HTTPSConnectionPool(host='api.finmindtrade.com', port=443): Read timed out. (read timeout=10)
+2026-12-30 15:46:58 [WARNING] FinMind 融資融券擷取失敗 2702: HTTPSConnectionPool(host='api.finmindtrade.com', port=443): Read timed out. (read timeout=10)
+2026-12-30 15:47:27 [WARNING] FinMind 法人資料擷取失敗 2739: HTTPSConnectionPool(host='api.finmindtrade.com', port=443): Read timed out. (read timeout=10)
+2026-12-30 15:47:31 [INFO]   已分析 100/300 檔...
+2026-12-30 15:47:43 [WARNING] FinMind 融資融券擷取失敗 4536: HTTPSConnectionPool(host='api.finmindtrade.com', port=443): Read timed out. (read timeout=10)
+2026-12-30 15:47:54 [WARNING] FinMind 月營收擷取失敗 2424: HTTPSConnectionPool(host='api.finmindtrade.com', port=443): Read timed out. (read timeout=10)
+2026-12-30 15:48:13 [WARNING] FinMind 財報資料擷取失敗 1598: HTTPSConnectionPool(host='api.finmindtrade.com', port=443): Read timed out. (read timeout=10)
+2026-12-30 15:48:29 [WARNING] FinMind 大戶持股資料擷取失敗 1598: HTTPSConnectionPool(host='api.finmindtrade.com', port=443): Read timed out. (read timeout=15)
+2026-12-30 15:48:40 [WARNING] FinMind 融資融券擷取失敗 1598: HTTPSConnectionPool(host='api.finmindtrade.com', port=443): Read timed out. (read timeout=10)
+2026-12-30 15:48:52 [WARNING] FinMind 融資融券擷取失敗 6807: HTTPSConnectionPool(host='api.finmindtrade.com', port=443): Read timed out. (read timeout=10)
+2026-12-30 15:49:15 [WARNING] FinMind 月營收擷取失敗 3708: HTTPSConnectionPool(host='api.finmindtrade.com', port=443): Read timed out. (read timeout=10)
+2026-12-30 15:49:29 [WARNING] FinMind 法人資料擷取失敗 3130: HTTPSConnectionPool(host='api.finmindtrade.com', port=443): Read timed out. (read timeout=10)
+2026-12-30 15:49:42 [WARNING] FinMind 融資融券擷取失敗 3557: HTTPSConnectionPool(host='api.finmindtrade.com', port=443): Read timed out. (read timeout=10)
+2026-12-30 15:49:53 [WARNING] FinMind 月營收擷取失敗 5306: HTTPSConnectionPool(host='api.finmindtrade.com', port=443): Read timed out. (read timeout=10)
+2026-12-30 15:50:07 [WARNING] FinMind 融資融券擷取失敗 8438: HTTPSConnectionPool(host='api.finmindtrade.com', port=443): Read timed out. (read timeout=10)
+2026-12-30 15:50:18 [WARNING] FinMind 財報資料擷取失敗 1472: HTTPSConnectionPool(host='api.finmindtrade.com', port=443): Read timed out. (read timeout=10)
+2026-12-30 15:50:37 [WARNING] FinMind 月營收擷取失敗 8422: HTTPSConnectionPool(host='api.finmindtrade.com', port=443): Read timed out. (read timeout=10)
+2026-12-30 15:50:42 [INFO]   已分析 120/300 檔...
+2026-12-30 15:50:55 [WARNING] FinMind 月營收擷取失敗 6671: HTTPSConnectionPool(host='api.finmindtrade.com', port=443): Read timed out. (read timeout=10)
+2026-12-30 15:51:19 [WARNING] FinMind 大戶持股資料擷取失敗 3054: HTTPSConnectionPool(host='api.finmindtrade.com', port=443): Read timed out. (read timeout=15)
+2026-12-30 15:51:35 [WARNING] FinMind 法人資料擷取失敗 6581: HTTPSConnectionPool(host='api.finmindtrade.com', port=443): Read timed out. (read timeout=10)
+2026-12-30 15:51:51 [WARNING] FinMind 法人資料擷取失敗 6641: HTTPSConnectionPool(host='api.finmindtrade.com', port=443): Read timed out. (read timeout=10)
+2026-12-30 15:52:05 [WARNING] FinMind 財報資料擷取失敗 6757: HTTPSConnectionPool(host='api.finmindtrade.com', port=443): Read timed out. (read timeout=10)
+2026-12-30 15:52:15 [WARNING] FinMind 月營收擷取失敗 6757: HTTPSConnectionPool(host='api.finmindtrade.com', port=443): Read timed out. (read timeout=10)
+2026-12-30 15:52:40 [WARNING] FinMind 月營收擷取失敗 2258: HTTPSConnectionPool(host='api.finmindtrade.com', port=443): Read timed out. (read timeout=10)
+2026-12-30 15:52:51 [WARNING] FinMind 法人資料擷取失敗 2258: HTTPSConnectionPool(host='api.finmindtrade.com', port=443): Read timed out. (read timeout=10)
+2026-12-30 15:53:02 [WARNING] FinMind 財報資料擷取失敗 6645: HTTPSConnectionPool(host='api.finmindtrade.com', port=443): Read timed out. (read timeout=10)
+2026-12-30 15:53:20 [WARNING] FinMind 財報資料擷取失敗 8487: HTTPSConnectionPool(host='api.finmindtrade.com', port=443): Read timed out. (read timeout=10)
+2026-12-30 15:53:23 [INFO]   已分析 140/300 檔...
+2026-12-30 15:53:41 [WARNING] FinMind 融資融券擷取失敗 6534: HTTPSConnectionPool(host='api.finmindtrade.com', port=443): Read timed out. (read timeout=10)
+2026-12-30 15:53:53 [WARNING] FinMind 法人資料擷取失敗 6854: HTTPSConnectionPool(host='api.finmindtrade.com', port=443): Read timed out. (read timeout=10)
+2026-12-30 15:54:23 [WARNING] FinMind 法人資料擷取失敗 6491: HTTPSConnectionPool(host='api.finmindtrade.com', port=443): Read timed out. (read timeout=10)
+2026-12-30 15:54:42 [WARNING] FinMind 法人資料擷取失敗 6550: HTTPSConnectionPool(host='api.finmindtrade.com', port=443): Read timed out. (read timeout=10)
+2026-12-30 15:55:08 [WARNING] FinMind 大戶持股資料擷取失敗 6525: HTTPSConnectionPool(host='api.finmindtrade.com', port=443): Read timed out. (read timeout=15)
+2026-12-30 15:55:21 [INFO]   已分析 160/300 檔...
+2026-12-30 15:55:34 [WARNING] FinMind 財報資料擷取失敗 6505: HTTPSConnectionPool(host='api.finmindtrade.com', port=443): Read timed out. (read timeout=10)
+2026-12-30 15:55:48 [WARNING] FinMind 法人資料擷取失敗 5388: HTTPSConnectionPool(host='api.finmindtrade.com', port=443): Read timed out. (read timeout=10)
+2026-12-30 15:56:15 [WARNING] FinMind 法人資料擷取失敗 5234: HTTPSConnectionPool(host='api.finmindtrade.com', port=443): Read timed out. (read timeout=10)
+2026-12-30 15:56:28 [WARNING] FinMind 法人資料擷取失敗 6598: HTTPSConnectionPool(host='api.finmindtrade.com', port=443): Read timed out. (read timeout=10)
+2026-12-30 15:56:34 [INFO] ✅ 分析完成: 172 檔股票
+2026-12-30 15:56:34 [INFO] 🏆 Step 5: 排名與篩選...
+2026-12-30 15:56:34 [INFO] 篩選完成，輸出前 10 名
+2026-12-30 15:56:34 [INFO] 🥇 第一名: 5203 訊連 (65.3分/B)
+2026-12-30 15:56:34 [INFO] 🎯 Step 5.5: 主題概念分析...
+2026-12-30 15:56:34 [INFO] 熱門主題 TOP3: ['電源管理/電網', 'AI PC/終端', '半導體設備材料']
+2026-12-30 15:56:34 [INFO] 📁 結果已儲存至 results/latest_screening.json
+2026-12-30 15:56:34 [INFO] 
+============================================================
+2026-12-30 15:56:34 [INFO] 🏆 篩選結果 TOP 10
+2026-12-30 15:56:34 [INFO] ============================================================
+2026-12-30 15:56:34 [INFO] 排名   代號       名稱           綜合分      評級
+2026-12-30 15:56:34 [INFO] --------------------------------------------------
+2026-12-30 15:56:34 [INFO] 1    5203     訊連           65.3     B
+2026-12-30 15:56:34 [INFO] 2    2395     研華           64.5     B
+2026-12-30 15:56:34 [INFO] 3    5388     中磊           63.1     B
+2026-12-30 15:56:34 [INFO] 4    2379     瑞昱           54.8     C+
+2026-12-30 15:56:34 [INFO] 5    6614     資拓宏宇         54.1     C+
+2026-12-30 15:56:34 [INFO] 6    6605     帝寶           53.0     C+
+2026-12-30 15:56:34 [INFO] 7    3557     嘉威           52.9     C+
+2026-12-30 15:56:34 [INFO] 8    5222     全訊           48.9     C+
+2026-12-30 15:56:34 [INFO] 9    1216     統一           48.0     C+
+2026-12-30 15:56:34 [INFO] 10   1730     花仙子          47.2     C
+2026-12-30 15:56:34 [INFO] ============================================================
+2026-12-30 15:56:34 [INFO] 
+🏭 熱門產業:
+2026-12-30 15:56:34 [INFO]   生技醫療業: +46.0%
+2026-12-30 15:56:34 [INFO]   創新板股票: +9.6%
+2026-12-30 15:56:34 [INFO]   油電燃氣業: +9.5%
+2026-12-30 15:56:34 [INFO] 
+📱 傳送 Telegram 通知...
+2026-12-30 15:56:34 [INFO] Telegram 初始化 - Token前10碼: 8969224197... 長度:46
+2026-12-30 15:56:38 [ERROR] Telegram 傳送失敗: 401 {"ok":false,"error_code":401,"description":"Unauthorized"}
+2026-12-30 15:56:38 [ERROR] Telegram 傳送失敗: 401 {"ok":false,"error_code":401,"description":"Unauthorized"}
+2026-12-30 15:56:39 [ERROR] Telegram 傳送失敗: 401 {"ok":false,"error_code":401,"description":"Unauthorized"}
+2026-12-30 15:56:39 [WARNING] ⚠️ Telegram 通知傳送失敗（請確認 BOT_TOKEN 和 CHAT_ID）
+2026-12-30 15:56:39 [INFO] 
+✅ 篩選完成！
